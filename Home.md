@@ -1,1 +1,1 @@
-Welcome to the work-in-progress that is the millejoh/emacs-ipython-notebook wiki. If you are looking for something more helpful you might try Matt Svaoi's [fork](https://github.com/flamingbear/emacs-ipython-notebook/wiki).
+Welcome to the work-in-progress that is the millejoh/emacs-ipython-notebook wiki. If you are looking for something more helpful you might try Matt Savoie's [fork](https://github.com/flamingbear/emacs-ipython-notebook/wiki).
