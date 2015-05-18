@@ -2,7 +2,7 @@ Note that the link are broken while I figure out how to upload some screenshots.
 
 # Notebook
 ## Simple inline plot
-![notebook_simple_plot.png](images/demo_plotnormal.png)
+![notebook_simple_plot.png](images/demo_plotnormal.PNG)
 
 ## Code completion
 ![notebook_auto_complete.png](images/notebook_auto_complete.png)
