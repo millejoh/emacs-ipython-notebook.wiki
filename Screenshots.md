@@ -1,3 +1,5 @@
+Note that the link are broken while I figure out how to upload some screenshots. The images are in need of updating anyways since they refer to old version of IPython and EIN.
+
 # Notebook
 ## Simple inline plot
 ![notebook_simple_plot.png](images/notebook_simple_plot.png)
