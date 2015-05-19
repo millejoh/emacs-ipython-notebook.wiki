@@ -1,4 +1,4 @@
-Note that the link are broken while I figure out how to upload some screenshots. The images are in need of updating anyways since they refer to old version of IPython and EIN. Hope no one finds the light-soap theme too unappealing.
+Note that some of the links below are broken while I figure out how to generate/upload the screenshots. The images are in need of updating anyways since they refer to old version of IPython and EIN. Hope no one finds the emacs light-soap theme too unappealing.
 
 # Notebook
 ## Simple inline plot
