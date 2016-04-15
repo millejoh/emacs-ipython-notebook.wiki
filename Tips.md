@@ -17,6 +17,8 @@ following to your init file:
 (shackle-mode)
 ```
 
+For a bit more discussion see https://github.com/millejoh/emacs-ipython-notebook/issues/75.
+
 ## Better background color in MuMaMo
 
 ```cl
