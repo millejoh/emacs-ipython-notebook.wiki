@@ -1,5 +1,22 @@
 # Tips/Troubleshooting
 
+
+## Controlling notebooklist buffer behavior
+
+Thanks to @maxgerlach for this suggestion. After opening a notebook, ein calls
+`pop-to-buffer` to display the newly created buffer. This unfortunately may not
+be the behavior people want. One good solution for controlling this is to
+install the [Shackle](https://github.com/wasamasa/shackle) package and add the
+following to your init file:
+
+```
+;;;; let's use package Shackle to prevent ein notebook buffers to pop
+;;;; up in the "other window"
+(require 'shackle)
+(setq shackle-rules '(("\\`\\*ein: .+?\\.ipynb\\*\\'" :regexp t :same t)))
+(shackle-mode)
+```
+
 ## Better background color in MuMaMo
 
 ```cl
