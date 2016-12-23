@@ -58,3 +58,9 @@ installed.
 EIN with Emacs zenburn-theme and [customized matplotlib color scheme](https://github.com/tkf/matplotlibrc-zenburn) (just for fun).
 
 ![zenburn_plots.png](images/zenburn_plots.PNG)
+
+# EIN Running an R Kernel
+
+EIN will connect to a non-python kernel, though support for this feature is experimental at the moment.
+
+![R-kernel-example.png](images/R-kernel-example.PNG)
