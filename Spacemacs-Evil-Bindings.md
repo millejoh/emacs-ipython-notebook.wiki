@@ -1,4 +1,4 @@
-The introduction of polymode support breaks the existing spacemacs/evil bindings for ein (ala the [`ipython-notebook`](https://github.com/syl20bnr/spacemacs/tree/master/layers/%2Blang/ipython-notebook). The solution is suprisingly simple - instead of declaring bindings with `spacemacs/set-leader-keys-for-major-mode` instead use `spacemacs/set-leader-keys-for-minor-mode`. See the example code below:
+The introduction of polymode support breaks the existing spacemacs/evil bindings for ein (ala the [`ipython-notebook`](https://github.com/syl20bnr/spacemacs/tree/master/layers/%2Blang/ipython-notebook) layer). The solution is suprisingly simple - instead of declaring bindings with `spacemacs/set-leader-keys-for-major-mode` instead use `spacemacs/set-leader-keys-for-minor-mode`. See the example code below:
 
 ```emacs-lisp
 (spacemacs/set-leader-keys-for-minor-mode 'ein:notebook
