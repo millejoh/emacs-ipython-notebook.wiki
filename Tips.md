@@ -1,5 +1,16 @@
 # Tips/Troubleshooting
 
+## 403 Responses from the Jupyter Server
+
+This seems to happen more commonly on Windows installations, and the exact cause is unclear but what seems to happening is that jupyter is not able to match the xsrf token curl puts into the header with the token jupyter is keeping locally. It maybe proxy related - see issue #464.
+
+There are a few potential workarounds, in order of preference:
+
+ 1. Add ("--noproxy" "127.0.0.1") to `request-curl-arguments` per this [comment](https://github.com/millejoh/emacs-ipython-notebook/issues/464#issuecomment-475484396).
+ 2. Disable xsrf checking on the jupyter server by setting `c.NotebookApp.disable_check_xsrf = True` in your jupyter notebook configuration file.
+
+Note method 2 is not recommended unless you are running jupyter locally and are not concerned about potential malicious attacks from unknown websites.
+
 ## SSL Errors on Secured Notebook Servers
 
 This happens most often when using curl as the request backend and self-signed certificates. Curl will refuse to handle unsigned certificates unless it is called with the --insecure. You can modify your `.curlrc` file per #225, or customize the `request-curl-options` variable in Emacs.
